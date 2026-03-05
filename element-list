@@ -1,0 +1,10 @@
+unnamed package
+monopoly.controller
+monopoly.game
+monopoly.model.role
+monopoly.model.tile
+monopoly.sound
+monopoly.ui.alert
+monopoly.ui.board
+monopoly.ui.player
+monopoly.util

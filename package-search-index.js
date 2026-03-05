@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"monopoly.controller"},{"l":"monopoly.game"},{"l":"monopoly.model.role"},{"l":"monopoly.model.tile"},{"l":"monopoly.sound"},{"l":"monopoly.ui.alert"},{"l":"monopoly.ui.board"},{"l":"monopoly.ui.player"},{"l":"monopoly.util"}];updateSearchResults();
